@@ -1,0 +1,81 @@
+<?php
+/* Piwigo flipflap v1.0.0
+ * Build: 2026-12-20 @13:21:40
+ * GPL v2+ — © Julien Moreau (Gotcha) */
+if (!defined('PHPWG_ROOT_PATH')) { die('Hacking attempt!'); }
+global $lang, $user;
+$jm_help_loc = (isset($user['language']) && substr($user['language'], 0, 2) === 'fr') ? 'fr' : 'en';
+$jm_help_cat = array(
+  'fr' => array(
+    'jm_help_support_label'   => 'Aide & support',
+    'jm_help_desc'            => "Besoin d'aide ou vous souhaitez signaler un problème avec ce plugin ? Consultez les ressources suivantes :",
+    'jm_help_repo_label'      => 'Discussions & suggestions',
+    'jm_help_wiki_label'      => 'Documentation (wiki)',
+    'jm_help_recheck_label'   => 'Re-vérifier les mises à jour',
+    'jm_help_recheck_license_label' => 'Re-vérifier la licence et les mises à jour',
+    'jm_help_issue_label'     => 'Signaler un bug',
+    'jm_help_copy_label'      => 'Copier le diagnostic',
+    'jm_help_copy_ok'         => 'Copié ✓',
+    'jm_help_copy_error'      => 'Échec de la copie',
+    'jm_help_config_omitted_notice' => "_Configuration omise — rapport trop long pour GitHub. Ce mini-rapport a été généré sans jmDiagnostic ; utilisez le bouton « Copier le diagnostic » pour la configuration complète._",
+    'jm_help_edition_field'   => 'Édition',
+    'jm_help_edition_free'    => 'Gratuite',
+    'jm_back_to_top_label'    => 'Retour en haut de page',
+    'jm_help_license_title'   => 'Licence %s Pro',
+    'jm_help_license_status'  => 'État de la licence',
+    'jm_help_license_active'  => '✓ Licence active',
+    'jm_help_license_inactive'=> '✗ Aucune licence active',
+    'jm_help_license_change_btn'    => 'Changer ma clé de licence',
+    'jm_help_license_change_title'  => 'Changer ma clé de licence',
+    'jm_help_license_change_body'   => 'Votre licence actuelle reste en place si la nouvelle clé est refusée.',
+    'jm_help_license_change_field'  => 'Nouvelle clé de licence',
+    'jm_help_license_change_submit' => 'Valider',
+    'jm_help_license_change_cancel' => 'Annuler',
+    'jm_help_plan_label'      => 'Plan :',
+    'jm_help_plan_annual'     => 'Annuel',
+    'jm_help_plan_lifetime'   => 'Perpétuel',
+    'jm_help_expiry_label'    => 'Expire le :',
+    'jm_help_expiry_warning'  => 'Votre licence expire dans moins de 30 jours.',
+    'jm_help_domain_hash'     => 'Hash du domaine :',
+    'jm_help_cert_expires'    => 'Token cache expire :',
+    'jm_help_drawer_open'     => "Ouvrir l'aide",
+  ),
+  'en' => array(
+    'jm_help_support_label'   => 'Help & support',
+    'jm_help_desc'            => 'Need help or want to report an issue with this plugin? Check out these resources:',
+    'jm_help_repo_label'      => 'Discussions & suggestions',
+    'jm_help_wiki_label'      => 'Documentation (wiki)',
+    'jm_help_recheck_label'   => 'Re-check for updates',
+    'jm_help_recheck_license_label' => 'Re-check license and updates',
+    'jm_help_issue_label'     => 'Report a bug',
+    'jm_help_copy_label'      => 'Copy diagnostics',
+    'jm_help_copy_ok'         => 'Copied ✓',
+    'jm_help_copy_error'      => 'Copy failed',
+    'jm_help_config_omitted_notice' => '_Configuration omitted — report too long for GitHub. This mini-report was generated without jmDiagnostic; use the “Copy diagnostic” button for the full configuration._',
+    'jm_help_edition_field'   => 'Edition',
+    'jm_help_edition_free'    => 'Free',
+    'jm_back_to_top_label'    => 'Back to top',
+    'jm_help_license_title'   => '%s Pro License',
+    'jm_help_license_status'  => 'License Status',
+    'jm_help_license_active'  => '✓ License Active',
+    'jm_help_license_inactive'=> '✗ No License Active',
+    'jm_help_license_change_btn'    => 'Change my license key',
+    'jm_help_license_change_title'  => 'Change my license key',
+    'jm_help_license_change_body'   => 'Your current license stays in place if the new key is refused.',
+    'jm_help_license_change_field'  => 'New license key',
+    'jm_help_license_change_submit' => 'Confirm',
+    'jm_help_license_change_cancel' => 'Cancel',
+    'jm_help_plan_label'      => 'Plan:',
+    'jm_help_plan_annual'     => 'Annual',
+    'jm_help_plan_lifetime'   => 'Lifetime',
+    'jm_help_expiry_label'    => 'Expires on:',
+    'jm_help_expiry_warning'  => 'Your licence expires in less than 30 days.',
+    'jm_help_domain_hash'     => 'Domain hash:',
+    'jm_help_cert_expires'    => 'Certificate valid until:',
+    'jm_help_drawer_open'     => 'Open help',
+  ),
+);
+foreach ($jm_help_cat[$jm_help_loc] as $jm_help_k => $jm_help_v) {
+  $lang[$jm_help_k] = $jm_help_v;
+}
+unset($jm_help_cat, $jm_help_loc, $jm_help_k, $jm_help_v);

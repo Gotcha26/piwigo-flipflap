@@ -1,0 +1,18 @@
+# flipflap — inventaire des chemins livrés par une version antérieure et
+# disparus depuis. Voir Gotcha26/piwigo_local#946.
+#
+# QUI LIT CE FICHIER : le cœur Piwigo, APRÈS l'extraction du ZIP de mise à jour
+# (extract_plugin_files(), admin/include/plugins.class.php). Chaque entrée est
+# unlink()ée si c'est un fichier, deltree()ée vers plugins/trash si c'est un
+# dossier ; le fichier s'efface ensuite lui-même — il doit donc être relivré par
+# chaque ZIP (BUILD_OPTIONAL_ROOT). Sans lui, le cœur n'efface RIEN : une install
+# antérieure garde indéfiniment son ancienne arborescence à côté de la nouvelle.
+#
+# RÈGLE ABSOLUE : une entrée ne doit JAMAIS désigner un chemin livré par la
+# version courante. La suppression ayant lieu APRÈS l'extraction, elle effacerait
+# un fichier tout juste installé. Un dossier qui subsiste dans les sources mais
+# dont seuls certains fichiers sont livrés se liste donc fichier par fichier,
+# jamais en bloc.
+#
+# Une ligne ne correspondant à aucun chemin existant est ignorée sans erreur
+# (realpath() rend false) : ces commentaires le sont donc aussi.

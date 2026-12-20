@@ -1,0 +1,30 @@
+[
+  {
+    "file": "01-premiers-pas.md",
+    "title": "01. Premiers pas avec flipflap"
+  },
+  {
+    "file": "02-desactiver-et-restaurer.md",
+    "title": "02. Le cycle couper / rallumer"
+  },
+  {
+    "file": "03-arret-d-urgence.md",
+    "title": "03. La tuile d'arrêt d'urgence"
+  },
+  {
+    "file": "04-verrouiller-la-galerie.md",
+    "title": "04. Verrouiller la galerie"
+  },
+  {
+    "file": "05-mode-sans-echec.md",
+    "title": "05. Le mode sans échec des plugins"
+  },
+  {
+    "file": "06-questions-frequentes.md",
+    "title": "06. FAQ et dépannage"
+  },
+  {
+    "file": "11-composants-partages.md",
+    "title": "11. Composants partagés"
+  }
+]

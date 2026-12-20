@@ -1,0 +1,30 @@
+[
+  {
+    "file": "01-getting-started.md",
+    "title": "01. Getting started with flipflap"
+  },
+  {
+    "file": "02-turn-off-and-restore.md",
+    "title": "02. The turn-off / restore cycle"
+  },
+  {
+    "file": "03-emergency-stop.md",
+    "title": "03. The emergency stop tile"
+  },
+  {
+    "file": "04-locking-the-gallery.md",
+    "title": "04. Locking the gallery"
+  },
+  {
+    "file": "05-safe-mode.md",
+    "title": "05. Safe mode for plugins"
+  },
+  {
+    "file": "06-faq.md",
+    "title": "06. FAQ and troubleshooting"
+  },
+  {
+    "file": "11-shared-components.md",
+    "title": "11. Shared components"
+  }
+]
