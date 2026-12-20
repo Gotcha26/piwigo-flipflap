@@ -1,5 +1,5 @@
 [Read the FR version 🇫🇷](LISEZMOI.md)
-![Banner](https://cdn.jsdelivr.net/gh/Gotcha26/piwigo-flipflap@v1.0.0/flipflap/user-docs/images/flipflap-banner.en.webp)
+![Banner](https://cdn.jsdelivr.net/gh/Gotcha26/piwigo-flipflap@main/flipflap/user-docs/images/flipflap-banner.en.webp)
 
 # flipflap
 
@@ -7,7 +7,7 @@ flipflap is an emergency kill switch for your Piwigo gallery's plugins: it remem
 plugins were active, turns them all off, and knows how to turn them back on.  
 It's the tool you open when the gallery goes haywire and you need to isolate a culprit.
 
-![flipflap in action: one click on the admin tile turns every plugin off, a second click turns them all back on](https://cdn.jsdelivr.net/gh/Gotcha26/piwigo-flipflap@v1.0.0/flipflap/user-docs/images/flipflap-demo.gif)
+![flipflap in action: one click on the admin tile turns every plugin off, a second click turns them all back on](https://cdn.jsdelivr.net/gh/Gotcha26/piwigo-flipflap@main/flipflap/user-docs/images/flipflap-demo.gif)
 
 ---
 
